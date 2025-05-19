@@ -16,6 +16,10 @@
 - It's not recommended to flash a Jetson over the university's network, as the JetPack SDK requires wake-on-LAN
 - The SDK will try to put the Jetson into flashing mode, and sometimes this will fail. You may want to manually put it in flashing mode before you start
 
+# Getting Intel RealSense cameras to work
+
+# Known Issues
+- Native ROS installs on AARCH do not come with gazebo. Docker is your friend
 
 
 # Appendix A: Example commands to flash JetPack 6.2 onto Orion AGX 64GB
